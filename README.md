@@ -405,10 +405,13 @@ SQL was used to calculate:
 \## 📷 Dashboard Screenshots
 
 
-<img width="1406" height="794" alt="Quick_Commerce_Dashboard_Blinkit_Filtered" src="https://github.com/user-attachments/assets/c1c72d10-f918-425f-8fef-4e11a9ae793a" />
-
+1.Quick_commerce Overview dashboard
 <img width="1408" height="785" alt="Quick_Commerce_Dashboard_Overview" src="https://github.com/user-attachments/assets/a0083785-c6fd-47c0-a3ef-48b95bf7fa9d" />
 
+2.Blinkit Filtered dashboard
+<img width="1406" height="794" alt="Quick_Commerce_Dashboard_Blinkit_Filtered" src="https://github.com/user-attachments/assets/c1c72d10-f918-425f-8fef-4e11a9ae793a" />
+
+3.Swiggy Instamart Filtered dashboard
 <img width="1407" height="788" alt="Quick_Commerce_Dashboard_Swiggy_Instamart_Filtered" src="https://github.com/user-attachments/assets/8fa69277-a53f-428a-9a93-a0d54d52865e" />
 
 
