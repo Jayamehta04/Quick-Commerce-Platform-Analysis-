@@ -1,4 +1,4 @@
-\# Quick Commerce Platform Analysis
+\# Quick Commerce Platform Analysis-Blinkit vs Swiggy Instamart vs JioMart
 
 
 
